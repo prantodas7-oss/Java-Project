@@ -1,0 +1,9 @@
+01;Bus;John;3;Cox's Bazar;01 sept;3 sept;Yes;10000
+02;Bike;Rain;4;Cox's Bazar;5 sept;8 sept;No;15000	
+03;Boat;karim;5;Cox's Bazar;9 sept;13 sept;Yes;25000
+04;Flight;salam;6;Cox's Bazar;14 sept;18 sept;Yes;35000
+05;Bike;Rahim;7;Cox's Bazar;20 sept;23 sept;Yes;45000
+06;Flight;Sujoy kumar;2;Switzerland;06 OCT;19 OCT;NO;2560000.0
+
+07;FLIGHT;SUJOY;2;New York;06 OCT;09 OCT;;150000.0
+07;JET;pp;5;d;1;2;YES;55.0

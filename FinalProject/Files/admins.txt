@@ -1,0 +1,10 @@
+sujoy;1234;01763882545;Rajshahi
+rahi;4321;01768986565;Tangail
+papel;1111;01765669995;Mymenshing
+pranto;2222;01763658946;Rajbari
+mahmud;1234;01763254865;Dhaka
+
+pkd;xxx;321954;pink  city
+Rahi;333;55221144;dhaka
+p;1234;01764000135;dhaka
+p;1234;01764000135;dhaka
